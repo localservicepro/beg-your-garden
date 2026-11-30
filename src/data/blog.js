@@ -355,4 +355,57 @@ export const posts = [
       { q: 'Does mulch stop weeds?', a: 'A 75–100 mm layer stops most weed seeds germinating by blocking light. It will not kill weeds that are already established, so weed the bed first.' },
     ],
   },
+  {
+    slug: 'when-to-prune-hedges-queensland',
+    title: 'When to Prune Hedges in Queensland: A Season-by-Season Guide',
+    metaTitle: 'When to Prune Hedges in Queensland | Beg Your Garden',
+    description: 'The best months to trim lilly pilly, murraya and other hedges in South-East Queensland, how often to cut them, and when a hard reduction is safe.',
+    keyword: 'when to prune hedges', volume: '"when to prune hedges" 110/mo (peaks 170 in Oct), KD 0 (DataForSEO) / 25 (Ubersuggest). Nov 2026 research.',
+    date: '2026-11-30', readTime: 6, image: 'hedge-trimming-lilly-pilly-ipswich-generated', imageAlt: 'Freshly trimmed lilly pilly hedge along an Ipswich front yard',
+    excerpt: 'In South-East Queensland the main hedge cut belongs in late winter, with lighter trims through the growing season. Here is the calendar for Ipswich hedges, plant by plant.',
+    related: 'garden-maintenance',
+    body: `
+<p>Most hedge advice online is written for cold climates, where you prune once in late winter and leave it alone. Ipswich hedges do not work like that. Lilly pilly, murraya and photinia grow for eight or nine months of the year here, so the question is less "which month" and more "how hard, and how often, at each point in the season". Here is the calendar that suits South-East Queensland.</p>
+<h2>The short answer</h2>
+<ul>
+<li><strong>Late winter to early spring (August–September):</strong> the main shaping cut, and the safest time for a hard reduction. The hedge is about to push its strongest growth, so it covers the cut quickly.</li>
+<li><strong>Spring to autumn (October–April):</strong> light maintenance trims every six to eight weeks for fast growers, to keep the face dense and the shape crisp.</li>
+<li><strong>Late autumn (May):</strong> a final tidy so the hedge goes into winter neat.</li>
+<li><strong>Mid-winter (June–July):</strong> leave it alone apart from a light tidy. Growth is slow, so cuts stay bare for weeks.</li>
+</ul>
+<h2>Why late winter is the main cut in Queensland</h2>
+<p>A hedge recovers from pruning by pushing new shoots from the buds behind the cut. Those buds wake up as soil temperatures rise in late August and September. Cut just before that flush and the hedge fills in within weeks. Cut hard in June and the bare stems sit exposed until spring.</p>
+<p>Late winter is also the coolest, driest window for the bigger job of bringing a hedge back down in height. Freshly exposed inner leaves have not seen direct sun for months, and in the January heat they can scorch. A reduction in August gives them time to harden off before summer.</p>
+<h2>Summer trims: little and often</h2>
+<p>From October to March our hedges grow faster than anywhere down south, especially after storms. The mistake is to let a hedge run for a whole summer and then take half a metre off in one go. That leaves woody, leafless gaps that take a season to close.</p>
+<p>Instead, trim lightly and often: take back the new growth to just outside the last cut, every six to eight weeks for lilly pilly and murraya and a little longer for slower hedges. On very hot days, trim in the morning and water the hedge afterwards.</p>
+<h2>Plant by plant</h2>
+<table class="table">
+<thead><tr><th>Hedge</th><th>Main cut</th><th>Maintenance trims</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Lilly pilly</td><td>Aug–Sep</td><td>Every 6–8 weeks, Oct–Apr</td><td>Tolerates hard reduction. New flush can attract psyllids (pimply leaves), so avoid constant cuts in peak summer if they are a problem.</td></tr>
+<tr><td>Murraya</td><td>Aug–Sep</td><td>After each flowering</td><td>Flowers after rain in spring and summer. Trim just after a flush of flowers to keep the next one.</td></tr>
+<tr><td>Photinia</td><td>Aug–Sep</td><td>Every 6–8 weeks</td><td>Each trim brings a fresh flush of red growth.</td></tr>
+<tr><td>Viburnum</td><td>Late winter</td><td>Every 8–12 weeks</td><td>Slower; keep the base wide so lower leaves get light.</td></tr>
+<tr><td>Box (buxus)</td><td>Late winter</td><td>2–3 light trims a year</td><td>Avoid cutting in full summer sun; it browns easily.</td></tr>
+<tr><td>Native screens (westringia, grevillea, callistemon)</td><td>After flowering</td><td>Light tip-prune</td><td>Most do not reshoot from old bare wood. Never cut back past the leaves.</td></tr>
+</tbody>
+</table>
+<h2>How to cut so the hedge stays thick</h2>
+<ol>
+<li><strong>Shape it wider at the base than the top.</strong> A slight taper lets light reach the lower branches. Hedges trimmed straight up and down, or wider at the top, go bare at the bottom.</li>
+<li><strong>Cut just outside the last trim line.</strong> Each light cut makes the hedge branch and thicken. Cutting back into older wood every time thins it out.</li>
+<li><strong>Check for nesting birds before a big spring cut.</strong> Spring is nesting season in Queensland; trim around an active nest or wait a few weeks.</li>
+<li><strong>Clean up the clippings.</strong> Clippings left on the lawn underneath smother the grass and can carry disease into the next cut.</li>
+</ol>
+<h2>When a hedge has got away from you</h2>
+<p>If a screen hedge is a metre taller and wider than you want, do not take it all off at once. Stage the reduction: bring the top down first in late winter, let it reshoot through spring, then bring the sides in on the next cut. Most lilly pilly, murraya and photinia hedges recover well from this. Native screens and conifers often do not reshoot from bare wood, so reduce them gradually and keep green leaves on every branch.</p>
+<div class="callout"><strong>Want it kept on schedule?</strong> We trim hedges across Ipswich and Springfield on a six- to twelve-week cycle set to the plant, handle staged hedge reduction for overgrown screens, and take the green waste away on the day. See <a href="/services/garden-maintenance/">garden maintenance &amp; hedge trimming</a>.</div>`,
+    faqs: [
+      { q: 'What month is best to trim hedges in Queensland?', a: 'August and September, just before the spring growth flush. That is the time for the main shaping cut or a hard reduction. Lighter trims then follow through the growing season.' },
+      { q: 'How often should I trim a lilly pilly hedge?', a: 'Every six to eight weeks from spring to autumn for a formal look, with a bigger shaping cut in late winter. In winter, growth slows and one light tidy is usually enough.' },
+      { q: 'Can I prune hedges in summer in Ipswich?', a: 'Yes, light trims are fine and keep fast growers in shape. Avoid heavy cuts in December and January, when freshly exposed inner leaves can scorch. Trim in the morning and water afterwards.' },
+      { q: 'How much can I cut off an overgrown hedge?', a: 'For lilly pilly, murraya and photinia, stage it: reduce the height in late winter, then the sides on the next cut. Native hedges and conifers often will not reshoot from bare wood, so keep green leaves on every branch.' },
+    ],
+  },
 ];
