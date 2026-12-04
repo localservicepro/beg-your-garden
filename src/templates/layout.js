@@ -84,6 +84,13 @@ ${noindex ? '<meta name="robots" content="noindex, nofollow">' : '<meta name="ro
 ${preload ? `<link rel="preload" as="image" href="${preload.href}"${preload.srcset ? ` imagesrcset="${preload.srcset}" imagesizes="${preload.sizes}"` : ''} fetchpriority="high">` : ''}
 <link rel="stylesheet" href="/assets/main.css?v=${assetHash}">
 <script>${spamGuard}</script>
+${site.clarityId ? `<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "${site.clarityId}");
+</script>` : ''}
 ${json}
 </head>
 <body>

@@ -33,7 +33,7 @@ export default ({ assetHash }) => {
   const privacy = `
 ${pageHero({ h1: 'Privacy Policy', plain: true, crumbs: [{ name: 'Home', href: '/' }, { name: 'Privacy Policy', href: '/privacy-policy/' }] })}
 <section class="section"><div class="container legal">
-<p><em>Last updated: 25 October 2026.</em></p>
+<p><em>Last updated: 4 December 2026.</em></p>
 <p>${site.name} (ABN ${site.abn}) (“we”, “us”) respects your privacy and handles personal information in line with the Australian Privacy Principles under the Privacy Act 1988 (Cth). This policy explains what we collect through this website and how it is used.</p>
 <h2>What we collect</h2>
 <p>When you request a quote we collect the details you enter in the form: your name, email address, phone number, property address and suburb, property size, the service you need, whether it is a one-off or regular job and how often, any job notes, any photos you attach, and whether you ticked the referral tick box. If you call or email us we keep the contact details and notes needed to quote and deliver the service.</p>
@@ -45,6 +45,7 @@ ${pageHero({ h1: 'Privacy Policy', plain: true, crumbs: [{ name: 'Home', href: '
 <p>Our quote form has an optional tick box. If you tick it and we cannot help you (for example you are outside our service area, we are fully booked, or you need a service we do not offer), you agree that we may pass your name, phone number, email address and suburb to a trusted local business that can help. We may receive a referral fee from that business. We do not pass on your job notes or photos. If you leave the box unticked, your details stay with us and are not shared with any referral partner. We record whether the box was ticked and the date and time you submitted the form. You can withdraw this consent at any time by emailing <a href="mailto:${site.email}">${site.email}</a>, and we will not refer your details after that.</p>
 <h2>Cookies and analytics</h2>
 <p>This site may use cookies and tracking scripts to understand how visitors use it and to attribute enquiries. You can disable cookies in your browser settings; the site will still work.</p>
+<p>We use Microsoft Clarity to see how visitors use this site, through heatmaps, behavioural metrics and session recordings, so we can improve the site. Website usage data is captured using first and third-party cookies and other tracking technologies, and details you type into forms are masked. For more on how Microsoft collects and uses your data, see the <a href="https://privacy.microsoft.com/privacystatement" rel="noopener">Microsoft Privacy Statement</a>.</p>
 <h2>Access and corrections</h2>
 <p>You can ask to see, correct or delete the personal information we hold about you by emailing <a href="mailto:${site.email}">${site.email}</a> or calling <a href="tel:${site.phoneRaw}">${site.phone}</a>. We will respond within a reasonable time.</p>
 <h2>Contact</h2>

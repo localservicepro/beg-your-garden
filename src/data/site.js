@@ -10,6 +10,7 @@ export const site = {
   phoneRaw: '+61411638432',
   email: 'team@begyourgarden.com',
   abn: '94 405 029 650',
+  clarityId: 'zkycb28fqy', // Microsoft Clarity project (heatmaps and session recordings)
   url: 'https://www.begyourgarden.com',
   suburb: 'Raceview',
   state: 'QLD',

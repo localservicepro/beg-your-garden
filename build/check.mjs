@@ -20,6 +20,7 @@ for (const f of files) {
   const forms = html.match(/<form[^>]*data-quote-form[^>]*>/g) || [];
   const badForm = forms.filter((f) => !f.includes('action="https://app.salesbrain.com.au/api/lead/fcf9185d-be89-4c32-a33d-60be36d877d3"') || !/method="POST"/i.test(f) || !f.includes('enctype="multipart/form-data"')).length;
   const formParts = forms.length && !(html.includes('name="_hp_url"') && html.includes('name="source_page"') && html.includes('name="redirect" value="https://www.begyourgarden.com/thank-you/"'));
+  const clarity = (html.match(/clarity\.ms\/tag\//g) || []).length === 1 && html.includes('"zkycb28fqy"');
   const nsw = /Tweed|Bilambil|Terranora|Banora|Palm Beach/i.test(html);
   const problems = [];
   if (h1 !== 1) problems.push(`h1=${h1}`);
@@ -30,6 +31,7 @@ for (const f of files) {
   if (!tracking) problems.push('CRM tracking script present (leads must go only through the Sales Brain lead endpoint)');
   if (badForm) problems.push(`${badForm} quote form(s) not posting multipart to the Sales Brain action`);
   if (formParts) problems.push('quote form missing _hp_url / source_page / redirect');
+  if (!clarity) problems.push('Microsoft Clarity tag missing or duplicated');
   if (nsw) problems.push('NSW place name found');
   if (problems.length) fail++;
   console.log(`${problems.length ? 'FAIL' : 'ok  '} ${rel.padEnd(44)} title=${title.length}ch desc=${desc.length}ch schema=${schemas.length} ${problems.join(', ')}`);
