@@ -1,4 +1,4 @@
-// Added by Sales Brain (Beacon): Google Analytics + Search Console tags in every built page. Safe to run twice.
+// Added by Sales Brain (Beacon): Google Analytics, Search Console and chat widget tags in every built page. Safe to run twice.
 import { readFileSync, writeFileSync, readdirSync, statSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
