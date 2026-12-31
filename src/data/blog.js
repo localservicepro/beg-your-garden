@@ -355,4 +355,65 @@ export const posts = [
       { q: 'Does mulch stop weeds?', a: 'A 75–100 mm layer stops most weed seeds germinating by blocking light. It will not kill weeds that are already established, so weed the bed first.' },
     ],
   },
+  {
+    slug: 'can-you-mow-wet-grass',
+    title: 'Can You Mow Wet Grass? What to Do After Queensland Rain',
+    metaTitle: 'Can You Mow Wet Grass? QLD Lawn Guide | Beg Your Garden',
+    description: 'Can you mow a wet lawn? Why it is better to wait, how long to leave it after a Queensland storm, and how to do it safely when the rain will not stop.',
+    keyword: 'can you mow wet grass', volume: '"can you mow wet grass" 1,600/mo, "mowing wet grass" 720/mo. Peaked at 2,900 in Nov 2026. KD 0 (Ubersuggest 24).',
+    date: '2027-01-01', readTime: 5, image: 'street-verge-mowing-raceview', imageAlt: 'Dry, freshly mown nature strip on a Raceview street in Ipswich',
+    excerpt: 'You can, but the lawn pays for it. Here is how to tell when it is dry enough, and what to do when it has rained all week and the grass is still growing.',
+    related: 'lawn-mowing',
+    body: `
+<p>You can mow wet grass, but it is better to wait if you have the choice. Wet grass bends instead of standing up, so the cut is uneven. The clippings clump, the wheels mark soft soil, and slopes get slippery. A lawn that is only damp from dew is a small problem. A lawn that squelches underfoot is a firm no.</p>
+<p>The catch in Ipswich is that our wettest months are also when the lawn grows fastest. Leave it for a fortnight of storms and you have a different problem. Here is how to judge it.</p>
+<h2>What goes wrong when you mow a wet lawn</h2>
+<ul>
+<li><strong>An uneven cut.</strong> Wet leaf lies flat under its own weight. The mower rides over some of it, and it stands back up the next day as a patchy, half-cut lawn.</li>
+<li><strong>Clumps.</strong> Wet clippings stick together and drop in heaps. Left there, they block the light and leave yellow patches underneath.</li>
+<li><strong>Ruts and compaction.</strong> Much of Ipswich sits on heavy clay that holds water after a storm. Wheels and boots press it down, and it sets hard once it dries.</li>
+<li><strong>Disease.</strong> Lawn fungus likes warm, wet conditions. Mowing through an infected patch can carry it across the yard on the wheels and clippings.</li>
+<li><strong>Slips.</strong> Wet grass on a slope is the most serious one. A sore-looking lawn grows back; a foot under a mower does not.</li>
+</ul>
+<h2>How long to wait after rain</h2>
+<p>There is no fixed number of hours, because sun, shade, slope and soil all change it. These are rough guides for a warm day in South East Queensland:</p>
+<table class="table">
+<thead><tr><th>What happened</th><th>Rough wait</th><th>What to check</th></tr></thead>
+<tbody>
+<tr><td>Morning dew</td><td>Until mid-morning</td><td>Leaf is dry to touch</td></tr>
+<tr><td>Light shower</td><td>A few hours of sun and breeze</td><td>No drops when you brush the grass</td></tr>
+<tr><td>Afternoon storm</td><td>The next day</td><td>Soil is firm underfoot</td></tr>
+<tr><td>Several days of rain</td><td>One to three dry days</td><td>No squelch, no footprints left behind</td></tr>
+</tbody>
+</table>
+<h3>The two-step test</h3>
+<ol>
+<li><strong>Walk on it.</strong> If water comes up around your shoe or your footprint stays, the soil is too soft for a mower.</li>
+<li><strong>Brush it.</strong> Run a hand over the leaf. If your palm comes up wet, the clippings will clump.</li>
+</ol>
+<p>Check the shaded side of the house and the lowest corner of the yard, not just the sunny patch near the driveway. They are always the last to dry.</p>
+<h2>If the rain will not stop</h2>
+<p>Some weeks there is no dry day, and waiting means the grass ends up knee-high. If the ground is firm and only the leaf is damp, a careful cut can be the lesser evil:</p>
+<ol>
+<li><strong>Pick the driest part of the day.</strong> That is usually mid to late afternoon, if the storms hold off.</li>
+<li><strong>Lift the cutting height.</strong> Go up a notch or two and just take the top off. Do a second, lower cut once the lawn dries out.</li>
+<li><strong>Go slowly and take narrower strips.</strong> Overlap each pass so the mower has less wet grass to deal with.</li>
+<li><strong>Stop and clear clumps safely.</strong> Switch the mower off and disconnect the power or spark plug lead before you go near the blade or chute.</li>
+<li><strong>Rake up what is left.</strong> Do not leave wet heaps sitting on the lawn overnight.</li>
+<li><strong>Leave slopes and boggy corners alone.</strong> They can wait, even if the rest is done.</li>
+</ol>
+<p>Never use a corded electric mower on wet grass, and never mow with a storm about.</p>
+<h2>When the lawn has got away from you</h2>
+<p>After a wet fortnight it is tempting to cut everything back to normal in one go. Try not to. Taking off more than a third of the leaf at once shocks the grass, and buffalo in particular is slow to recover. Bring it down over two or three cuts, a few days to a week apart. Our guide on <a href="/blog/how-often-should-you-mow-your-lawn-queensland/">how often to mow your lawn in Queensland</a> has the heights and intervals for each grass type.</p>
+<p>If brown patches appear once it dries out, check before you blame the mower. Wet summers are also <a href="/blog/lawn-grubs-ipswich-signs-and-treatment/">lawn grub</a> season.</p>
+<h2>How we handle rain on our routes</h2>
+<p>We would rather move a route than mow a soaked lawn and leave ruts in it. If rain shifts your day, you get an early message with the new one, so you are not left guessing whether anyone is coming.</p>
+<div class="callout"><strong>Tired of chasing dry days?</strong> Our <a href="/services/lawn-mowing/">scheduled lawn mowing</a> across Ipswich and Springfield keeps the lawn on a regular cycle, and we sort out the rain reschedules for you.</div>`,
+    faqs: [
+      { q: 'Is it OK to mow the lawn when it is wet?', a: 'It is better to wait. Wet grass cuts unevenly and clumps, and soft soil marks easily. If the ground is firm and only the leaf is damp, you can take a light cut on a higher setting.' },
+      { q: 'How long after rain should I wait to mow?', a: 'After a light shower, a few hours of sun is often enough. After a heavy storm, leave it until the next day, and allow one to three dry days after a long wet spell. The soil should feel firm underfoot.' },
+      { q: 'Can I mow in the morning when there is dew on the grass?', a: 'Wait until mid-morning if you can. Dew wets the leaf rather than the soil, so it will not cause ruts, but the clippings will still clump and the cut will be less even.' },
+      { q: 'Is it better to mow wet grass or let it get too long?', a: 'If the ground is firm, one high, light cut on damp grass is usually better than letting it get knee-high. If the ground is boggy, wait, then bring the height down over two or three cuts.' },
+    ],
+  },
 ];
